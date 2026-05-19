@@ -1,0 +1,18 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "subject": "URGENT: Cybersecurity Awareness Training - Deadline May 31",
+      "from": "training@ibm.com",
+      "received": "2026-05-15T10:30:00Z",
+      "body": "Dear Employee,\n\nThis is a mandatory reminder to complete your Cybersecurity Awareness Training by May 31, 2026.\n\nThe training covers:\n- Phishing detection\n- Password security\n- Data protection best practices\n- Incident reporting procedures\n\nPlease log in to the training portal and complete the course as soon as possible.\n\nDeadline: May 31, 2026\n\nThank you,\nIBM Training Team"
+    },
+    {
+      "id": 2,
+      "subject": "Leadership Skills Development Program - Deadline June 15",
+      "from": "hr-training@ibm.com",
+      "received": "2026-05-16T14:45:00Z",
+      "body": "Hello,\n\nYou have been enrolled in the Leadership Skills Development Program.\n\nThis comprehensive training includes:\n- Effective communication strategies\n- Team management techniques\n- Conflict resolution\n- Strategic decision making\n\nThe program consists of 4 modules and should take approximately 3 hours to complete.\n\nDeadline: June 15, 2026\n\nAccess the training portal to begin your learning journey.\n\nBest regards,\nHR Training Department"
+    }
+  ]
+}
