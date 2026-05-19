@@ -1,0 +1,25 @@
+{
+  "demo_settings": {
+    "username": "Venkatesh",
+    "login_delay_minutes": 5,
+    "snooze_duration_minutes": 5,
+    "completion_check_delay_seconds": 30,
+    "run_continuously": true,
+    "check_interval_seconds": 60
+  },
+  "timesheet_notification": {
+    "enabled": true,
+    "title": "Timesheet Submission Reminder",
+    "message": "Please submit your timesheet. Timely submission helps ensure accurate payroll processing.",
+    "link": "https://time.ibm.com/week",
+    "schedule": {
+      "day": "Monday",
+      "time": "09:00"
+    }
+  },
+  "training_notification": {
+    "enabled": true,
+    "check_emails": true,
+    "email_check_interval_minutes": 15
+  }
+}
