@@ -1,0 +1,156 @@
+================================================================================
+COMPREHENSIVE TEST REPORT
+Employee Notification System
+================================================================================
+Generated: 2026-05-21 14:48:47
+Total Tests: 36
+Passed: 35
+Failed: 0
+Warnings: 1
+Success Rate: 97.2%
+================================================================================
+
+1. Database File Exists
+   Status: PASS
+   Message: Found at C:\Users\ThathaVenkatesh\OneDrive - IBM\Desktop\BOBtest1\notification_demo\notifications.db
+
+2. notification_states Table
+   Status: PASS
+   Message: Table exists
+
+3. responses Table
+   Status: PASS
+   Message: Table exists
+
+4. notification_states Columns
+   Status: PASS
+   Message: Has 10 columns
+
+5. responses Columns
+   Status: PASS
+   Message: Has 5 columns
+
+6. Config File Exists
+   Status: PASS
+   Message: Found at C:\Users\ThathaVenkatesh\OneDrive - IBM\Desktop\BOBtest1\notification_demo\config.json
+
+7. Config Section: demo_settings
+   Status: PASS
+   Message: Section exists
+
+8. Config Section: timesheet_notification
+   Status: PASS
+   Message: Section exists
+
+9. Config Section: training_notification
+   Status: PASS
+   Message: Section exists
+
+10. Username Setting
+   Status: PASS
+   Message: Username: Venkatesh
+
+11. NotificationDemo Init
+   Status: PASS
+   Message: Instance created successfully
+
+12. Config Attribute
+   Status: PASS
+   Message: Config loaded
+
+13. Database Path
+   Status: PASS
+   Message: Path: C:\Users\ThathaVenkatesh\OneDrive - IBM\Desktop\BOBtest1\notification_demo\notifications.db
+
+14. Username
+   Status: PASS
+   Message: Username: Venkatesh
+
+15. Get Timesheet State
+   Status: WARN
+   Message: No state found (may be first run)
+
+16. Update State
+   Status: PASS
+   Message: State updated successfully
+
+17. Verify State Update
+   Status: PASS
+   Message: State correctly updated to PENDING
+
+18. Sample Emails File
+   Status: PASS
+   Message: File exists
+
+19. Email Count
+   Status: PASS
+   Message: Found 2 sample emails
+
+20. Training Email Detection
+   Status: PASS
+   Message: Detected 2 training emails
+
+21. Log Response
+   Status: PASS
+   Message: Response logged successfully
+
+22. Log File Created
+   Status: PASS
+   Message: Log file: C:\Users\ThathaVenkatesh\OneDrive - IBM\Desktop\BOBtest1\notification_demo\responses.log
+
+23. Log File Size
+   Status: PASS
+   Message: Size: 1395 bytes
+
+24. Database Logging
+   Status: PASS
+   Message: Found 2 logged responses
+
+25. Method: show_timesheet_popup
+   Status: PASS
+   Message: Method exists and is callable
+
+26. Method: show_training_popup
+   Status: PASS
+   Message: Method exists and is callable
+
+27. Method: check_timesheet_notification
+   Status: PASS
+   Message: Method exists and is callable
+
+28. Method: check_training_notification
+   Status: PASS
+   Message: Method exists and is callable
+
+29. Method: check_training_notifications
+   Status: PASS
+   Message: Method exists and is callable
+
+30. Method: show_completion_check
+   Status: PASS
+   Message: Method exists and is callable
+
+31. Method: show_training_completion_check
+   Status: PASS
+   Message: Method exists and is callable
+
+32. Method: handle_response
+   Status: PASS
+   Message: Method exists and is callable
+
+33. Query notification_states
+   Status: PASS
+   Message: Retrieved 1 rows
+
+34. Query responses
+   Status: PASS
+   Message: Retrieved 2 rows
+
+35. INSERT Operation
+   Status: PASS
+   Message: Test record inserted
+
+36. DELETE Operation
+   Status: PASS
+   Message: Test record deleted
+

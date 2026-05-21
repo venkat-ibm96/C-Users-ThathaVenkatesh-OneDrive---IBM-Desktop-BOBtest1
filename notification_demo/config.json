@@ -1,11 +1,11 @@
 {
   "demo_settings": {
     "username": "Venkatesh",
-    "login_delay_minutes": 5,
-    "snooze_duration_minutes": 5,
+    "login_delay_minutes": 0.5,
+    "snooze_duration_minutes": 0.5,
     "completion_check_delay_seconds": 30,
-    "run_continuously": true,
-    "check_interval_seconds": 60
+    "check_interval_seconds": 60,
+    "debug_mode": false
   },
   "timesheet_notification": {
     "enabled": true,
@@ -20,6 +20,6 @@
   "training_notification": {
     "enabled": true,
     "check_emails": true,
-    "email_check_interval_minutes": 15
+    "email_check_interval_minutes": 1
   }
 }
